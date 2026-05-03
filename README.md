@@ -46,3 +46,7 @@ Through this project, I learned:
 - List operations
 - Loops and conditions
 - Building a simple real-world application
+
+## Project Output
+
+![Output Screenshot](Screenshot 2026-05-03 103527.png)
